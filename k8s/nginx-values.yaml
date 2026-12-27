@@ -1,0 +1,10 @@
+controller:
+  service:
+    type: NodePort
+    nodePorts:
+      http: 30080
+  config:
+    worker-processes: "2"
+    disable-access-log: "true"
+  admissionWebhooks:
+    enabled: false

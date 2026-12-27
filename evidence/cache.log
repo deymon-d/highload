@@ -1,0 +1,25 @@
+Identical summary {"count":1000,"mean":500.08386999999976,"p95":555.59}
+start=2026-12-20T20:14:32.188249154Z mode=bypass target_rps=200 seconds=15
+end=2026-12-20T20:14:47.188656221Z elapsed_s=15.0002
+requests=3000 ok=3000 errors=0 success_rps=199.997
+ms mean=0.6738 p50=0.650 p95=0.902 p99=1.250 max=3.927
+anomalies=0 cache_hits=0
+seconds_with_success=15/15
+start=2026-12-20T20:14:47.196439307Z mode=hit target_rps=200 seconds=15
+end=2026-12-20T20:15:02.196755882Z elapsed_s=15.0001
+requests=3000 ok=3000 errors=0 success_rps=199.999
+ms mean=0.3969 p50=0.377 p95=0.576 p99=0.693 max=1.300
+anomalies=0 cache_hits=2999
+seconds_with_success=15/15
+start=2026-12-20T20:15:02.205989016Z mode=hit target_rps=200 seconds=15
+end=2026-12-20T20:15:17.206891516Z elapsed_s=15.0007
+requests=3000 ok=3000 errors=0 success_rps=199.990
+ms mean=0.4056 p50=0.388 p95=0.592 p99=0.683 max=3.968
+anomalies=0 cache_hits=3000
+seconds_with_success=15/15
+start=2026-12-20T20:15:17.215990983Z mode=bypass target_rps=200 seconds=15
+end=2026-12-20T20:15:32.217248362Z elapsed_s=15.0011
+requests=3000 ok=3000 errors=0 success_rps=199.986
+ms mean=0.5973 p50=0.572 p95=0.833 p99=0.951 max=1.467
+anomalies=0 cache_hits=0
+seconds_with_success=15/15

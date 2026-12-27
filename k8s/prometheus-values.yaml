@@ -1,0 +1,29 @@
+server:
+  global:
+    scrape_interval: 5s
+    scrape_timeout: 4s
+    evaluation_interval: 5s
+  persistentVolume:
+    enabled: false
+  retention: 1d
+alertmanager:
+  enabled: true
+  persistence:
+    enabled: false
+prometheus-node-exporter:
+  enabled: false
+prometheus-pushgateway:
+  enabled: false
+serverFiles:
+  alerting_rules.yml:
+    groups:
+      - name: stream
+        rules:
+          - record: stream:anomaly_rate
+            expr: sum(rate(stream_anomalies_total[30s])) / clamp_min(sum(rate(stream_events_total[30s])), 0.001)
+          - alert: StreamAnomalies
+            expr: sum(increase(stream_anomalies_total[1m])) > 5
+            labels:
+              severity: warning
+            annotations:
+              summary: "Больше пяти аномалий за минуту"

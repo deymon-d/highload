@@ -1,0 +1,2 @@
+NAME     REFERENCE           TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+stream   Deployment/stream   cpu: 50%/70%   2         5         4          3h10m

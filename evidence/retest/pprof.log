@@ -1,0 +1,22 @@
+File: stream
+Type: cpu
+Time: Dec 27, 2026 at 11:17am (UTC)
+Duration: 40s, Total samples = 790ms ( 1.97%)
+Showing nodes accounting for 600ms, 75.95% of 790ms total
+Showing top 15 nodes out of 200
+      flat  flat%   sum%        cum   cum%
+     190ms 24.05% 24.05%      190ms 24.05%  runtime/internal/syscall.Syscall6
+     160ms 20.25% 44.30%      160ms 20.25%  runtime.futex
+      50ms  6.33% 50.63%       50ms  6.33%  runtime.nanotime
+      40ms  5.06% 55.70%       40ms  5.06%  runtime.memclrNoHeapPointers
+      30ms  3.80% 59.49%       30ms  3.80%  indexbytebody
+      20ms  2.53% 62.03%      100ms 12.66%  runtime.mallocgc
+      20ms  2.53% 64.56%       30ms  3.80%  runtime.stealWork
+      20ms  2.53% 67.09%       20ms  2.53%  time.now
+      10ms  1.27% 68.35%       20ms  2.53%  encoding/json.(*Decoder).refill
+      10ms  1.27% 69.62%       10ms  1.27%  encoding/json.state1
+      10ms  1.27% 70.89%       10ms  1.27%  github.com/prometheus/client_golang/prometheus.(*Timer).ObserveDuration
+      10ms  1.27% 72.15%       10ms  1.27%  github.com/prometheus/procfs.parseStat
+      10ms  1.27% 73.42%      150ms 18.99%  github.com/redis/go-redis/v9.(*Script).EvalSha
+      10ms  1.27% 74.68%       30ms  3.80%  github.com/redis/go-redis/v9/internal/pool.connCheck
+      10ms  1.27% 75.95%       50ms  6.33%  github.com/redis/go-redis/v9/internal/proto.(*Reader).readLine

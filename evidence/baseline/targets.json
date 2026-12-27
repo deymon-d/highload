@@ -1,0 +1,22 @@
+[
+  {
+    "health": "up",
+    "lastScrape": "2026-12-20T19:55:47.986937158Z",
+    "scrapeUrl": "http://10.244.0.30:8080/metrics"
+  },
+  {
+    "health": "up",
+    "lastScrape": "2026-12-20T19:55:46.080876761Z",
+    "scrapeUrl": "http://10.244.0.31:8080/metrics"
+  },
+  {
+    "health": "up",
+    "lastScrape": "2026-12-20T19:55:47.97333225Z",
+    "scrapeUrl": "http://10.244.0.27:8080/metrics"
+  },
+  {
+    "health": "up",
+    "lastScrape": "2026-12-20T19:55:46.194654544Z",
+    "scrapeUrl": "http://10.244.0.28:8080/metrics"
+  }
+]

@@ -1,0 +1,29 @@
+image:
+  tag: 11.6.1
+persistence:
+  enabled: false
+resources:
+  requests: {cpu: 100m, memory: 256Mi}
+  limits: {memory: 768Mi}
+grafana.ini:
+  auth.anonymous:
+    enabled: true
+    org_role: Viewer
+datasources:
+  datasources.yaml:
+    apiVersion: 1
+    datasources:
+      - name: Prometheus
+        uid: prometheus
+        type: prometheus
+        access: proxy
+        url: http://prometheus-server
+        isDefault: true
+        jsonData:
+          httpMethod: POST
+          timeInterval: 5s
+sidecar:
+  dashboards:
+    enabled: true
+    label: grafana_dashboard
+    searchNamespace: highload

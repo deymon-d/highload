@@ -1,0 +1,27 @@
+[
+  {
+    "name": "edge",
+    "chart": "ingress-nginx-4.12.1",
+    "status": "deployed"
+  },
+  {
+    "name": "grafana",
+    "chart": "grafana-8.10.4",
+    "status": "deployed"
+  },
+  {
+    "name": "metrics",
+    "chart": "metrics-server-3.12.2",
+    "status": "deployed"
+  },
+  {
+    "name": "prometheus",
+    "chart": "prometheus-27.11.0",
+    "status": "deployed"
+  },
+  {
+    "name": "redis",
+    "chart": "redis-20.11.3",
+    "status": "deployed"
+  }
+]

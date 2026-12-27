@@ -1,0 +1,6 @@
+start=2026-12-27T11:21:27.908596361Z mode=post target_rps=1100 seconds=90
+end=2026-12-27T11:22:57.917421046Z elapsed_s=90.0024
+requests=99000 ok=99000 errors=0 success_rps=1099.971
+ms mean=0.3107 p50=0.296 p95=0.413 p99=0.508 max=5.552
+anomalies=5510 cache_hits=0
+seconds_with_success=90/90

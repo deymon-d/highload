@@ -1,0 +1,22 @@
+File: stream
+Type: cpu
+Time: Dec 20, 2026 at 8:09pm (UTC)
+Duration: 40.06s, Total samples = 640ms ( 1.60%)
+Showing nodes accounting for 490ms, 76.56% of 640ms total
+Showing top 15 nodes out of 185
+      flat  flat%   sum%        cum   cum%
+     220ms 34.38% 34.38%      220ms 34.38%  runtime/internal/syscall.Syscall6
+      70ms 10.94% 45.31%       70ms 10.94%  runtime.futex
+      40ms  6.25% 51.56%       40ms  6.25%  runtime.memclrNoHeapPointers
+      30ms  4.69% 56.25%       80ms 12.50%  runtime.mallocgc
+      20ms  3.12% 59.38%       20ms  3.12%  indexbytebody
+      20ms  3.12% 62.50%       20ms  3.12%  runtime.mapaccess1_faststr
+      10ms  1.56% 64.06%       10ms  1.56%  compress/flate.(*compressor).deflate
+      10ms  1.56% 65.62%       20ms  3.12%  encoding/json.structEncoder.encode
+      10ms  1.56% 67.19%       80ms 12.50%  internal/poll.(*FD).Read
+      10ms  1.56% 68.75%       10ms  1.56%  memeqbody
+      10ms  1.56% 70.31%       90ms 14.06%  net.(*conn).Read
+      10ms  1.56% 71.88%       10ms  1.56%  net.SplitHostPort
+      10ms  1.56% 73.44%       10ms  1.56%  net/http.(*body).Close
+      10ms  1.56% 75.00%       20ms  3.12%  net/http.(*connReader).startBackgroundRead
+      10ms  1.56% 76.56%      290ms 45.31%  net/http.HandlerFunc.ServeHTTP

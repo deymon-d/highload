@@ -1,0 +1,28 @@
+NAME                                                 READY   STATUS    RESTARTS   AGE
+pod/edge-ingress-nginx-controller-85f7f479f6-6ncf4   1/1     Running   0          18m
+pod/grafana-ddc655757-59b57                          2/2     Running   0          3h4m
+pod/metrics-metrics-server-597b55f986-kx5rl          1/1     Running   0          3h4m
+pod/prometheus-alertmanager-0                        1/1     Running   0          3h4m
+pod/prometheus-kube-state-metrics-5786697699-g8cxj   1/1     Running   0          3h4m
+pod/prometheus-server-5f79cd55fb-4dv5b               2/2     Running   0          3h4m
+pod/redis-master-5dbd688b4d-lf7t9                    1/1     Running   0          3h4m
+pod/stream-5c48fc66b6-5kk8l                          1/1     Running   0          46s
+pod/stream-5c48fc66b6-df9pk                          1/1     Running   0          46s
+
+NAME                                       TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)                      AGE
+service/edge-ingress-nginx-controller      NodePort    10.96.149.207   <none>        80:30080/TCP,443:30436/TCP   3h5m
+service/grafana                            ClusterIP   10.96.2.102     <none>        80/TCP                       3h5m
+service/metrics-metrics-server             ClusterIP   10.96.82.203    <none>        443/TCP                      3h5m
+service/prometheus-alertmanager            ClusterIP   10.96.170.106   <none>        9093/TCP                     3h5m
+service/prometheus-alertmanager-headless   ClusterIP   None            <none>        9093/TCP                     3h5m
+service/prometheus-kube-state-metrics      ClusterIP   10.96.158.250   <none>        8080/TCP                     3h5m
+service/prometheus-server                  ClusterIP   10.96.49.59     <none>        80/TCP                       3h5m
+service/redis-headless                     ClusterIP   None            <none>        6379/TCP                     3h5m
+service/redis-master                       ClusterIP   10.96.99.213    <none>        6379/TCP                     3h5m
+service/stream                             ClusterIP   10.96.4.250     <none>        80/TCP                       3h5m
+
+NAME                                         REFERENCE           TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/stream   Deployment/stream   cpu: 2%/70%   2         5         2          3h5m
+
+NAME                               CLASS   HOSTS   ADDRESS         PORTS   AGE
+ingress.networking.k8s.io/stream   nginx   *       10.96.149.207   80      3h5m

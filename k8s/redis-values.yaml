@@ -1,0 +1,21 @@
+architecture: standalone
+global:
+  security:
+    allowInsecureImages: true
+image:
+  repository: bitnamilegacy/redis
+  tag: 7.4.2-debian-12-r9
+auth:
+  enabled: false
+master:
+  kind: Deployment
+  persistence:
+    enabled: false
+  resources:
+    requests: {cpu: 100m, memory: 96Mi}
+    limits: {memory: 256Mi}
+commonConfiguration: |-
+  appendonly no
+  save ""
+  maxmemory 96mb
+  maxmemory-policy volatile-lru

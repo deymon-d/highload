@@ -1,0 +1,4 @@
+maxmemory-policy
+volatile-lru
+maxmemory
+100663296

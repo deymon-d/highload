@@ -1,0 +1,19 @@
+[
+  {
+    "labels": {
+      "alertname": "StreamAnomalies",
+      "severity": "warning"
+    },
+    "annotations": {
+      "summary": "Больше пяти аномалий за минуту"
+    },
+    "startsAt": "2026-12-20T20:06:36.637Z",
+    "updatedAt": "2026-12-20T20:07:43.165Z",
+    "status": {
+      "inhibitedBy": [],
+      "mutedBy": [],
+      "silencedBy": [],
+      "state": "active"
+    }
+  }
+]
